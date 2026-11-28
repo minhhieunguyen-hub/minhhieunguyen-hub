@@ -1,18 +1,10 @@
-### Xin chào, mình là Minh Hiếu 👋
+### Hello, I am Hieu Nguyen 👋
 
-- 🎓 Sinh viên ngành **Tự động hóa** tại **Đại học Bách khoa Hà Nội (HUST)**
-- ⚡ Quan tâm đến **Điện tử công suất (Power Electronics)**, thiết kế phần cứng PCB
-- 🛠️ Công cụ thường dùng: `MATLAB/Simulink` • `LTspice` • `PSIM` • `KiCad` • `Ansys Maxwell`
+- 🎓 Studying at Ha Noi University of Science and Technology
+- Born in 2005
 
 ---
 
-### 🔧 Kỹ năng & Công cụ (Tech Stack)
-
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
